@@ -4,6 +4,14 @@
 
 # 開発機能一覧
 
+## 画面スケッチ
+![sketch1](https://user-images.githubusercontent.com/12209444/55956776-b6ec3680-5c9f-11e9-93ba-f633ce6af7fb.png)
+![sketch2](https://user-images.githubusercontent.com/12209444/55956851-e13df400-5c9f-11e9-9ff9-f8aee38a5831.png)
+![sketch3](https://user-images.githubusercontent.com/12209444/55956891-f74bb480-5c9f-11e9-9aa8-411662b1f33b.png)
+![sketch4](https://user-images.githubusercontent.com/12209444/55956907-ff0b5900-5c9f-11e9-8320-37552298b4e1.png)
+![sketch5](https://user-images.githubusercontent.com/12209444/55956919-05013a00-5ca0-11e9-9a36-14d01da62a85.png)
+![sketch6](https://user-images.githubusercontent.com/12209444/55956931-0a5e8480-5ca0-11e9-86f3-15ba4bc1fcd7.png)
+
 ## ホームタブ
 * Redis上のeyeからの画像を表示する
 * brainが格納した、Redis上の、人がいる確率、動いている確率、寝ている確率をグラフ表示する
