@@ -5,12 +5,12 @@
 # 開発機能一覧
 
 ## 画面スケッチ
-![sketch1](https://user-images.githubusercontent.com/12209444/55956776-b6ec3680-5c9f-11e9-93ba-f633ce6af7fb.png)
-![sketch2](https://user-images.githubusercontent.com/12209444/55956851-e13df400-5c9f-11e9-9ff9-f8aee38a5831.png)
-![sketch3](https://user-images.githubusercontent.com/12209444/55956891-f74bb480-5c9f-11e9-9aa8-411662b1f33b.png)
-![sketch4](https://user-images.githubusercontent.com/12209444/55956907-ff0b5900-5c9f-11e9-8320-37552298b4e1.png)
-![sketch5](https://user-images.githubusercontent.com/12209444/55956919-05013a00-5ca0-11e9-9a36-14d01da62a85.png)
-![sketch6](https://user-images.githubusercontent.com/12209444/55956931-0a5e8480-5ca0-11e9-86f3-15ba4bc1fcd7.png)
+![sketch1](https://user-images.githubusercontent.com/12209444/56470882-a3eb1a80-6486-11e9-8ff7-66058389e64c.png)
+![sketch2](https://user-images.githubusercontent.com/12209444/56470883-a6e60b00-6486-11e9-9a4a-33499fdff29c.png)
+![sketch3](https://user-images.githubusercontent.com/12209444/56470885-a9486500-6486-11e9-87fb-d8f8bc4353f9.png)
+![sketch4](https://user-images.githubusercontent.com/12209444/56470887-ac435580-6486-11e9-95fa-eeb2e1a4adef.png)
+![sketch5](https://user-images.githubusercontent.com/12209444/56470891-aea5af80-6486-11e9-93dd-2e674775c1e5.png)
+![sketch6](https://user-images.githubusercontent.com/12209444/56470892-b1080980-6486-11e9-8da9-cf5de1530d1e.png)
 
 ## ホームタブ
 * Redis上のeyeからの画像を表示する
