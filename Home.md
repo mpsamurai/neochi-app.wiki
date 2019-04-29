@@ -5,8 +5,8 @@
 # 開発機能一覧
 
 ## 画面スケッチ
-![sketch1](https://user-images.githubusercontent.com/12209444/56470882-a3eb1a80-6486-11e9-8ff7-66058389e64c.png)
-![sketch2](https://user-images.githubusercontent.com/12209444/56470883-a6e60b00-6486-11e9-9a4a-33499fdff29c.png)
+![sketch1](https://user-images.githubusercontent.com/12209444/56872489-ba840980-6a64-11e9-81f2-e6c966a708e4.png)
+![sketch2](https://user-images.githubusercontent.com/12209444/56872490-bce66380-6a64-11e9-9ed6-5c04ce31e718.png)
 ![sketch3](https://user-images.githubusercontent.com/12209444/56470885-a9486500-6486-11e9-87fb-d8f8bc4353f9.png)
 ![sketch4](https://user-images.githubusercontent.com/12209444/56470887-ac435580-6486-11e9-95fa-eeb2e1a4adef.png)
 ![sketch5](https://user-images.githubusercontent.com/12209444/56470891-aea5af80-6486-11e9-93dd-2e674775c1e5.png)
